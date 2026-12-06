@@ -166,6 +166,12 @@ include:
   - _pages
   - files
 exclude:
+  - AGENTS.md
+  - NOTES.md
+  - MIGRATION.md
+  - Gemfile.lock
+  - docker-compose.yaml
+  - gar-alligator-txxy.squarespace.com
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
